@@ -334,7 +334,7 @@ const at=(l,v,lab)=>`<div class="at"><span>${l}</span><i class="dots">${[1,2,3,4
 const card=w=>`<article class="w${w[14]?' club':''}"><div class="ph" style="background:${T[w[4]].bg}"><span class="tg">${T[w[4]].n}</span>${bottle(w[4])}</div><div class="bd"><h4>${w[0]}</h4><div class="rg">${w[2]} · ${w[3]}</div><p>${w[5]}</p>
 ${at('무게감',w[6],L.body[w[6]-1])}${at('당도',w[7],L.sweet[w[7]-1])}${at('산도',w[11],L.acid[w[11]-1])}${w[12]?at('타닌',w[12],L.tan[w[12]-1]):''}
 <div class="at"><span>향</span></div><div class="nose">${w[10].split('·').map(a=>`<span>${a}</span>`).join('')}</div>
-<div class="temp">추천 온도 ${w[13]}</div><div class="pair">어울리는 음식 · ${w[9]}</div>${w[14]?`<div class="ev"><b>${EV[w[14]][0]}</b> · ${EV[w[14]][1]}${w[15]?`<em>${w[15]}</em>`:''}<a href="${EV[w[14]][2]}" target="_blank" rel="noopener">게시물 보기</a></div>`:''}</div></article>`;
+<div class="temp">추천 온도 ${w[13]}</div><div class="pair">어울리는 음식 · ${w[9]}</div>${w[14]?`<div class="ev"><b>${EV[w[14]][0]}</b> · ${EV[w[14]][1]}${w[15]?`<em>${w[15]}</em>`:''}</div>`:''}</div></article>`;
 let cc='fr',ft='all';
 function render(){
   $('#tabs').innerHTML=C.map(c=>`<button class="tab" aria-pressed="${c[0]===cc}" data-c="${c[0]}">${c[1]} <small>${W.filter(w=>w[1]===c[0]).length}</small></button>`).join('');
